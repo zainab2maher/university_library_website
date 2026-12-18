@@ -3,12 +3,14 @@
     padding: 0;
     box-sizing: border-box;
 }
+
 body {
     font-family: Arial, sans-serif;
     background-color: #f4f6f9;
     color: #333;
     line-height: 1.6;
 }
+
 header {
     background-color: #102a43;
     color: white;
@@ -17,32 +19,39 @@ header {
     justify-content: space-between;
     align-items: center;
 }
+
 header h2 {
     color: #f4c542;
 }
+
 nav a {
     color: white;
     text-decoration: none;
     margin-left: 25px;
     font-size: 16px;
 }
+
 nav a:hover {
     color: #f4c542;
 }
+
 .hero {
     background: linear-gradient(135deg, #102a43, #334e68);
     color: white;
     text-align: center;
     padding: 100px 20px;
 }
+
 .hero h1 {
     font-size: 38px;
     margin-bottom: 20px;
 }
+
 .hero p {
     font-size: 18px;
     margin-bottom: 30px;
 }
+
 .btn {
     display: inline-block;
     background-color: #f4c542;
@@ -52,17 +61,21 @@ nav a:hover {
     border-radius: 6px;
     font-weight: bold;
 }
+
 .btn:hover {
     background-color: white;
 }
+
 .intro {
     text-align: center;
     padding: 60px 20px;
 }
+
 .intro h2 {
     color: #102a43;
     margin-bottom: 15px;
 }
+
 #books {
     text-align: center;
     padding: 50px 30px;
@@ -168,6 +181,7 @@ footer {
     margin-top: 15px;
     font-weight: bold;
 }
+
 .menu-toggle {
     display: none;
     background: none;
@@ -202,6 +216,7 @@ footer {
         margin: 10px 0;
     }
 }
+
 @media (max-width: 360px) {
     header {
         padding: 12px;
@@ -232,6 +247,7 @@ footer {
         padding: 20px;
     }
 }
+
 @media (min-width: 1200px) {
     .hero h1 {
         font-size: 42px;
@@ -245,6 +261,7 @@ footer {
         padding: 70px 100px;
     }
 }
+
 .categories article img {
     width: 100%;
     height: 180px;
@@ -264,6 +281,7 @@ footer {
     flex-direction: column;
     justify-content: space-between;
 }
+
 .search-box {
     text-align: center;
     margin-bottom: 25px;
@@ -285,4 +303,37 @@ footer {
 
 .categories article:hover {
     transform: translateY(-5px);
+}
+
+/* Borrow Form & Responsive Units */
+.borrow-section {
+    max-width: 32rem;
+    margin: 2.5rem auto;
+    padding: 1.5rem;
+    background-color: #ffffff;
+    border-radius: 0.5rem;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.form-group {
+    margin-bottom: 1rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.4rem;
+    font-weight: bold;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 0.6rem;
+    border: 1px solid #cccccc;
+    border-radius: 0.25rem;
+}
+
+.borrow-message {
+    margin-top: 1rem;
+    font-weight: bold;
+    color: #2e7d32;
 }
